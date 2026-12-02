@@ -1,0 +1,25 @@
+{
+  "algorithm": "maze-dfs/v1",
+  "puzzle": {
+    "goal": [
+      5,
+      7
+    ],
+    "grid": [
+      "#########",
+      "#.......#",
+      "#######.#",
+      "#...#...#",
+      "#.###.###",
+      "#.......#",
+      "#########"
+    ],
+    "start": [
+      1,
+      1
+    ]
+  },
+  "puzzle_sha256": "2bdaa1385e4c0e1e0173df2928d13a644e5335b019990fe3aa6e8e8740f8e9d1",
+  "shortest_move_count": 14,
+  "solution": "RRRRRRDDLLDDRR"
+}
